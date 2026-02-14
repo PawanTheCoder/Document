@@ -1,0 +1,9 @@
+# Core dependencies
+Pillow>=10.0.0
+watchdog>=3.0.0
+python-magic>=0.4.27
+pyinstaller>=5.13.0  # For creating executable
+
+# Optional for better performance
+natsort>=8.4.0  # Natural sorting
+send2trash>=1.8.2  # Safe delete to recycle bin
