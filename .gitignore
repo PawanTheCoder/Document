@@ -8,14 +8,12 @@ env/
 venv/
 ENV/
 env.bak/
-venv.bak/
 pip-log.txt
 pip-delete-this-directory.txt
 .pytest_cache/
 
 # IDE
 .vscode/
-.idea/
 *.swp
 *.swo
 
